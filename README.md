@@ -69,16 +69,4 @@ backend/
 - "Confirm Location" moves to a submission success screen; "Change" resets
   back to upload
 
-## Note on testing location
-
-Browsers only allow the Geolocation API on secure contexts — `localhost` is
-fine, but it will silently fail on a plain `http://<lan-ip>` address. Use
-`http://localhost:5173` (or serve over HTTPS) when testing.
-
-## Day 2/3 (not built yet)
-
-- "Explore Issues" public map view (all citizens' reports)
-- Backend + MongoDB persistence for submitted reports
-- Authentication
-- Actually routing submitted reports to a city system
 
